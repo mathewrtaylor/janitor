@@ -1,4 +1,5 @@
 destinations:
+    applications: ~/Documents/Apps
     audio: ~/Music
     three_d: ~/Documents/3dPrints
     docs: ~/Documents/Docs
@@ -9,11 +10,14 @@ destinations:
     powerpoint: ~/Documents/Powerpoint
     programs: ~/Documents/Programs
     python: ~/Documents/Python
+    scripts: ~/Documents/Scripts
     sql: ~/Documents/SQL
     videos: ~/Videos
     web: ~/Documents/Web
     zips: ~/Documents/Zip
 file_types:
+    applications:
+    - .deb
     audio:
     - .aac
     - .aiff
@@ -129,6 +133,7 @@ file_types:
     - .pbiviz
     - .rsds
     powerpoint:
+    - .odp
     - .ppt
     - .pptx
     programs:
@@ -144,9 +149,13 @@ file_types:
     python:
     - .ipynb
     - .py
+    scripts:
+    - .bat
+    - .sh
     sql:
     - .sql
     videos:
+    - .avif
     - .webm
     - .mpg
     - .mp2
@@ -173,6 +182,7 @@ file_types:
     zips:
     - .7z
     - .deb
+    - .flatpakref
     - .gz
     - .jar
     - .md5
